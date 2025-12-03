@@ -1,0 +1,7 @@
+# Compiled binaries
+tictactoe
+*.exe
+*.out
+
+# Test files
+/tmp/
